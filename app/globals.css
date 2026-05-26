@@ -1,0 +1,74 @@
+@import "leaflet/dist/leaflet.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 200 24% 97%;
+  --foreground: 222 35% 13%;
+  --muted: 200 20% 92%;
+  --muted-foreground: 215 16% 42%;
+  --border: 200 16% 84%;
+  --card: 0 0% 100%;
+  --card-foreground: 222 35% 13%;
+  --accent: 175 76% 30%;
+  --accent-foreground: 180 100% 97%;
+  --accent-soft: 184 45% 88%;
+  --success: 158 64% 36%;
+  --warning: 30 88% 44%;
+  --danger: 0 76% 46%;
+}
+
+.dark {
+  --background: 220 20% 10%;
+  --foreground: 210 18% 94%;
+  --muted: 220 16% 18%;
+  --muted-foreground: 215 16% 70%;
+  --border: 220 14% 24%;
+  --card: 220 20% 12%;
+  --card-foreground: 210 18% 94%;
+  --accent: 175 70% 42%;
+  --accent-foreground: 180 100% 8%;
+  --accent-soft: 193 24% 18%;
+  --success: 142 72% 56%;
+  --warning: 38 92% 62%;
+  --danger: 0 88% 70%;
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+}
+
+body::before {
+  content: "";
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  opacity: 0.35;
+  background-image:
+    linear-gradient(rgba(15, 23, 42, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(15, 23, 42, 0.03) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+a,
+button,
+input {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.transport-marker-icon {
+  background: transparent !important;
+  border: 0 !important;
+}
